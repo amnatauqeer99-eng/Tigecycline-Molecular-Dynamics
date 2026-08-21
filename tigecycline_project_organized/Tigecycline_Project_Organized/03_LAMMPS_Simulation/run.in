@@ -1,0 +1,40 @@
+
+
+# ----------------- Init Section -----------------
+
+include "system.in.init"
+
+
+# ----------------- Atom Definition Section -----------------
+
+read_data "system.data"
+
+# ----------------- Settings Section -----------------
+
+include "system.in.settings"
+fix fShakeTIP3P all shake 0.0001 20 0 b 929 a 128
+
+# -- minimization protocol --
+unfix fShakeTIP3P  # Disable SHAKE for minimization
+minimize 1.0e-4 1.0e-6 100000 400000
+
+# -- simulation protocol --
+timestep     1.0
+thermo       100
+thermo_style custom step temp ke pe etotal epair ebond eangle edihed press vol
+
+# --- RDF Setup ---
+compute myRDF all rdf 100 1 2
+fix rdf_out all ave/time 100 1 100 c_myRDF[*] file rdf.dat mode vector
+
+# --- PMF / Distance (basic) ---
+group type1 type 1
+group type2 type 2
+compute dist type1 group/group type2
+
+# --- Dump and NPT ---
+dump traj all custom 2000 traj_npt.lammpstrj id mol type x y z ix iy iz
+fix fxnpt all npt temp 298.0 298.0 100.0 iso 1.0 1.0 1000.0 drag 0.2
+run 500000
+
+write_data "system_after_npt.data"
