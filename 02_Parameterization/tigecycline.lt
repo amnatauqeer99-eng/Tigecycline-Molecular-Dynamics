@@ -1,0 +1,178 @@
+import "gaff.lt"
+
+tigecycline inherits GAFF{
+write("Data Atoms") {
+
+
+
+ $atom:A1   $mol  @atom:oh  -0.570800      -4.6800    -1.6380     1.9090
+ $atom:A2   $mol  @atom:o   -0.574100     -2.1970    -2.4210     1.8780
+ $atom:A3   $mol  @atom:oh   -0.490100    -3.7530    -2.6410    -0.7810
+ $atom:A4   $mol   @atom:oh  -0.515100    -0.0110    -2.4510     0.2940
+ $atom:A5   $mol  @atom:o    -0.564100     -6.5610     1.1740    -1.4100
+ $atom:A6   $mol  @atom:oh   -0.514100       2.5840    -2.0730     0.2740
+ $atom:A7   $mol  @atom:o     -0.679100     -6.6270    -1.4230    -2.9060
+ $atom:A8   $mol  @atom:o     -0.606100     6.0520     1.3640     0.4390
+ $atom:A9    $mol  @atom:n3     -0.712600    -6.5320     0.5770     1.5490
+ $atom:A10   $mol  @atom:nh     -0.634000     1.7810     3.3630    -0.6040
+ $atom:A11   $mol  @atom:n      -0.646000     -4.3760    -1.2870    -3.4010
+ $atom:A12   $mol  @atom:n      -0.454100      4.7150    -0.4350    -0.2730
+ $atom:A13   $mol  @atom:n3     -0.808200       8.3340    -0.0300     0.1890
+ $atom:A14    $mol  @atom:c3    -0.049700       -4.0450     0.5630     1.1590
+ $atom:A15   $mol  @atom:c3       0.128000      -3.8740    -0.9500     0.9460
+ $atom:A16   $mol  @atom:c3    -0.084400       -2.9610     1.3700     0.4170
+ $atom:A17   $mol  @atom:c3     0.005500       -1.5340     0.9750     0.8230
+ $atom:A18   $mol  @atom:c3     0.094500        -5.4370     1.0360     0.6960
+ $atom:A19   $mol  @atom:ce    -0.331400        -1.3180    -0.5150     0.7720
+ $atom:A20   $mol  @atom:c      0.573300        -2.4360    -1.3830     1.2580
+ $atom:A21   $mol  @atom:c3     -0.037100       -0.5430     1.7460    -0.0740
+ $atom:A22   $mol  @atom:c2      0.240900       -4.2970    -1.4160    -0.4340
+ $atom:A23   $mol  @atom:c        0.610300       -5.7590     0.5540    -0.7090
+ $atom:A24  $mol  @atom:ca      -0.033300       0.8410     1.1520    -0.0920
+ $atom:A25  $mol  @atom:cf       0.272900        -0.1580    -1.0810     0.3880
+ $atom:A26  $mol  @atom:ce       -0.380400      -5.1360    -0.7120    -1.2240
+ $atom:A27  $mol  @atom:ca       -0.136800        1.0200    -0.2320     0.0940
+ $atom:A28  $mol  @atom:ca        0.094600         1.9420     1.9770    -0.3670
+ $atom:A29  $mol  @atom:c3         0.146600        -6.2800     0.9450     2.9410
+ $atom:A30  $mol  @atom:c3        0.146600          -7.8010     1.1380     1.0910
+ $atom:A31  $mol  @atom:ca         0.130100         2.3260    -0.7480     0.0430
+ $atom:A32  $mol  @atom:c           0.691300       -5.4720    -1.1750    -2.5830
+ $atom:A33  $mol  @atom:ca         -0.143000         3.2260     1.4440    -0.4280
+ $atom:A34  $mol  @atom:ca          0.045600       3.4180     0.0830    -0.2180
+ $atom:A35  $mol  @atom:c3          0.161600        1.5470     3.8530    -1.9450
+ $atom:A36  $mol  @atom:c3          0.161600         1.8410     4.3030     0.4960
+ $atom:A37  $mol  @atom:c           0.663100          5.9210     0.2080     0.0490
+ $atom:A38  $mol  @atom:c3          0.099800         7.1020    -0.7260    -0.1540
+ $atom:A39  $mol  @atom:c3          0.182200           9.4890    -0.9000     0.0150
+ $atom:A40  $mol  @atom:c3         -0.100767          10.7510    -0.1200   0.4010
+ $atom:A41  $mol  @atom:c3         -0.100767             9.5740    -1.3480    -1.4490
+ $atom:A42   $mol  @atom:c3          -0.100767         9.3250    -2.1190     0.9300
+ $atom:A43   $mol  @atom:hc          0.090700          -3.8890     0.7960     2.2190
+ $atom:A44   $mol  @atom:hc          0.060200           -3.1000     2.4390     0.6230
+ $atom:A45   $mol  @atom:hc          0.062700           -3.0790     1.2520    -0.6680
+ $atom:A46   $mol  @atom:hc           0.052700        -1.3710     1.2830     1.8660
+ $atom:A47   $mol  @atom:h1           0.070200           -5.4220     2.1350     0.6630
+ $atom:A48   $mol  @atom:hc           0.070200         -0.5340     2.7850     0.2730
+ $atom:A49   $mol  @atom:hc            0.070200        -0.8980     1.7570    -1.1130
+ $atom:A50   $mol  @atom:ho            0.039533         -4.6510    -2.5900     1.7090
+ $atom:A51   $mol  @atom:h1            0.039533         -7.1660     0.7400     3.5560
+ $atom:A52  $mol  @atom:h1             0.039533         -6.0410     2.0080     3.0560
+ $atom:A53  $mol  @atom:h1             0.039533         -5.4900     0.3450     3.4010
+ $atom:A54  $mol  @atom:h1             0.039533        -8.5860     0.9640     1.8390
+ $atom:A55  $mol  @atom:h1             0.039533         -8.1780     0.6340     0.1960
+ $atom:A56  $mol  @atom:h1             0.039533         -7.7550     2.2200     0.9200
+ $atom:A57  $mol  @atom:ho            0.489000           -4.0820    -2.8960    -1.6580
+ $atom:A58  $mol  @atom:ha             0.183000         4.0530     2.1050    -0.6730
+ $atom:A59  $mol  @atom:ho            0.474000           -0.8650    -2.8870     0.4400
+ $atom:A60  $mol  @atom:hn             0.326500          -3.4350    -1.0610    -3.0960
+ $atom:A61  $mol  @atom:hn             0.326500            -4.4760    -1.5990    -4.3620
+ $atom:A62  $mol  @atom:ho             0.449000            3.4930    -2.1760     0.5980
+ $atom:A63  $mol  @atom:hn             0.336500            4.7830    -1.4380    -0.4290
+ $atom:A64  $mol  @atom:h1              0.039200          2.2630     3.4170    -2.6510
+ $atom:A65  $mol  @atom:h1             0.039200           0.5350     3.5990    -2.2780
+ $atom:A66  $mol   @atom:h1            0.039200           1.6550     4.9410    -2.0020
+ $atom:A67   $mol  @atom:h1             0.039200          1.4160     3.8780     1.4120
+ $atom:A68   $mol  @atom:h1           0.039200            2.8820     4.5790     0.6970
+ $atom:A69   $mol  @atom:h1              0.039200           1.2820     5.2170     0.2710
+ $atom:A70   $mol  @atom:h1             0.055700           6.9070    -1.5860     0.4940
+ $atom:A71   $mol  @atom:h1             0.055700             7.0630    -1.0360    -1.2030
+ $atom:A72   $mol  @atom:hn             0.380800            8.4320     0.7970    -0.4010
+ $atom:A73   $mol  @atom:hc              0.040367             11.6480    -0.7410     0.2960
+ $atom:A74   $mol  @atom:hc              0.040367           10.7060     0.2220     1.4420
+ $atom:A75   $mol  @atom:hc               0.040367           10.8860     0.7630    -0.2350
+ $atom:A76   $mol  @atom:hc               0.040367          10.5380    -1.8370    -1.6390
+ $atom:A77   $mol  @atom:hc               0.040367          9.5080    -0.4980    -2.1380
+ $atom:A78   $mol  @atom:hc               0.040367           8.8080    -2.0790    -1.7270
+ $atom:A79   $mol  @atom:hc                0.040367        10.2680    -2.6760     0.9900
+ $atom:A80   $mol  @atom:hc                0.040367        9.0660    -1.8260     1.9550
+ $atom:A81   $mol  @atom:hc                0.040367        8.5780    -2.8370     0.5740
+}
+write('Data Bond List') {
+$bond:B1     $atom:A1     $atom:A15
+$bond:B2     $atom:A1     $atom:A50
+$bond:B3     $atom:A2     $atom:A20
+$bond:B4     $atom:A3     $atom:A22
+$bond:B5     $atom:A3     $atom:A57
+$bond:B6     $atom:A4     $atom:A25
+$bond:B7     $atom:A4     $atom:A59
+$bond:B8     $atom:A5     $atom:A23
+$bond:B9     $atom:A6     $atom:A31
+$bond:B10    $atom:A6     $atom:A62
+$bond:B11    $atom:A7     $atom:A32
+$bond:B12    $atom:A8     $atom:A37
+$bond:B13    $atom:A9     $atom:A18
+$bond:B14    $atom:A9     $atom:A29
+$bond:B15    $atom:A9     $atom:A30
+$bond:B16    $atom:A10    $atom:A28
+$bond:B17    $atom:A10    $atom:A35
+$bond:B18    $atom:A10    $atom:A36
+$bond:B19    $atom:A11    $atom:A32
+$bond:B20    $atom:A11    $atom:A60
+$bond:B21    $atom:A11    $atom:A61
+$bond:B22    $atom:A12    $atom:A34
+$bond:B23    $atom:A12    $atom:A37
+$bond:B24    $atom:A12    $atom:A63
+$bond:B25    $atom:A13    $atom:A38
+$bond:B26    $atom:A13    $atom:A39
+$bond:B27    $atom:A13    $atom:A72
+$bond:B28    $atom:A14    $atom:A15
+$bond:B29    $atom:A14    $atom:A16
+$bond:B30    $atom:A14    $atom:A18
+$bond:B31    $atom:A14    $atom:A43
+$bond:B32    $atom:A15    $atom:A20
+$bond:B33    $atom:A15    $atom:A22
+$bond:B34    $atom:A16    $atom:A17
+$bond:B35    $atom:A16    $atom:A44
+$bond:B36    $atom:A16    $atom:A45
+$bond:B37    $atom:A17    $atom:A19
+$bond:B38    $atom:A17    $atom:A21
+$bond:B39    $atom:A17    $atom:A46
+$bond:B40    $atom:A18    $atom:A23
+$bond:B41    $atom:A18    $atom:A47
+$bond:B42    $atom:A19     $atom:A20
+$bond:B43    $atom:A19     $atom:A25
+$bond:B44    $atom:A21     $atom:A24
+$bond:B45    $atom:A21     $atom:A48
+$bond:B46    $atom:A21     $atom:A49
+$bond:B47    $atom:A22     $atom:A26
+$bond:B48    $atom:A23     $atom:A26
+$bond:B49    $atom:A24     $atom:A27
+$bond:B50    $atom:A24     $atom:A28
+$bond:B51    $atom:A25     $atom:A27
+$bond:B52    $atom:A26     $atom:A32
+$bond:B53    $atom:A27     $atom:A31
+$bond:B54    $atom:A28     $atom:A33
+$bond:B55    $atom:A29     $atom:A51
+$bond:B56    $atom:A29     $atom:A52
+$bond:B57    $atom:A29    $atom:A53
+$bond:B58    $atom:A30     $atom:A54
+$bond:B59    $atom:A30     $atom:A55
+$bond:B60    $atom:A30     $atom:A56
+$bond:B61    $atom:A31     $atom:A34
+$bond:B62    $atom:A33    $atom:A34
+$bond:B63    $atom:A33     $atom:A58
+$bond:B64    $atom:A35     $atom:A64
+$bond:B65    $atom:A35     $atom:A65
+$bond:B66    $atom:A35     $atom:A66
+$bond:B67    $atom:A36     $atom:A67
+$bond:B68    $atom:A36     $atom:A68
+$bond:B69    $atom:A36     $atom:A69
+$bond:B70    $atom:A37     $atom:A38
+$bond:B71    $atom:A38     $atom:A70
+$bond:B72    $atom:A38     $atom:A71
+$bond:B73    $atom:A39     $atom:A40
+$bond:B74    $atom:A39    $atom:A41
+$bond:B75    $atom:A39     $atom:A42
+$bond:B76    $atom:A40     $atom:A73
+$bond:B77    $atom:A40     $atom:A74
+$bond:B78    $atom:A40     $atom:A75
+$bond:B79    $atom:A41     $atom:A76
+$bond:B80    $atom:A41     $atom:A77
+$bond:B81    $atom:A41    $atom:A78
+$bond:B82    $atom:A42     $atom:A79
+$bond:B83    $atom:A42     $atom:A80
+$bond:B84    $atom:A42     $atom:A81
+
+}
+}
+
